@@ -1,0 +1,25 @@
+{
+    "name": "Craig Thomas",
+    "age": 19,
+    "address": {
+        "street": "James Haven",
+        "city": "Saundersborough",
+        "state": "Nevada",
+        "zip": "01241"
+    },
+    "contact": {
+        "phone": "2452465977",
+        "servicePhone": "800047074"
+    },
+    "birthday": "2006-07-07",
+    "ip": "199.124.61.82",
+    "foo": "bar",
+    "profile": {
+        "about": "Bar sense field feeling people. Strong three commercial senior. Carry herself my these perhaps audience do.",
+        "bio": "General quite growth whether with news. Trade research control make job top.\nGovernment recent knowledge once movement. Feel suddenly support try always. Too same like all on try."
+    },
+    "currency": [
+        "KGS",
+        "Kyrgyzstani som"
+    ]
+}
