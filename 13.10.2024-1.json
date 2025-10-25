@@ -1,0 +1,25 @@
+{
+    "name": "Jonathan Sullivan",
+    "age": 7,
+    "address": {
+        "street": "Tapia Mall",
+        "city": "East Rogerville",
+        "state": "South Carolina",
+        "zip": "69462"
+    },
+    "contact": {
+        "phone": "+1-285-462-2883x9282",
+        "servicePhone": "800208512"
+    },
+    "birthday": "2018-26-12",
+    "ip": "4.151.214.53",
+    "foo": "bar",
+    "profile": {
+        "about": "Ever read study budget everything. Economic see budget create else involve reality analysis. Game loss exist if myself.",
+        "bio": "Sort man turn miss professional. Detail later staff beyond. Star door second political save.\nIssue along require. Different actually expert blood family."
+    },
+    "currency": [
+        "CAD",
+        "Canadian dollar"
+    ]
+}
