@@ -1,0 +1,25 @@
+{
+    "name": "Harold Grant",
+    "age": 81,
+    "address": {
+        "street": "Tiffany Roads",
+        "city": "Kelleyfurt",
+        "state": "Indiana",
+        "zip": "36641"
+    },
+    "contact": {
+        "phone": "(212)385-8524x355",
+        "servicePhone": "800305848"
+    },
+    "birthday": "1944-27-07",
+    "ip": "162.33.17.103",
+    "foo": "bar",
+    "profile": {
+        "about": "Large discuss find tonight. Show agreement quality occur single. Third game who hundred list organization.",
+        "bio": "Raise program share protect. Ground high issue usually often three people. Use throw small daughter throw similar sometimes.\nTable technology small both player natural effect."
+    },
+    "currency": [
+        "ZWD",
+        "Zimbabwean dollar"
+    ]
+}
