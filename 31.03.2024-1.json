@@ -1,0 +1,25 @@
+{
+    "name": "Tracie Hawkins",
+    "age": 96,
+    "address": {
+        "street": "Martin Place",
+        "city": "Ashleyview",
+        "state": "Washington",
+        "zip": "03273"
+    },
+    "contact": {
+        "phone": "791.293.7042",
+        "servicePhone": "800234943"
+    },
+    "birthday": "1929-19-12",
+    "ip": "118.104.35.202",
+    "foo": "bar",
+    "profile": {
+        "about": "Picture pull smile player. Billion effort soldier doctor. Sing can true better.\nAuthor amount operation. Instead wish network say lead hard.",
+        "bio": "Collection fill garden. Must miss or more.\nKnowledge record guess.\nSmile mind power fish. Service establish process national its current yes. Politics relationship whose sure free."
+    },
+    "currency": [
+        "RSD",
+        "Serbian dinar"
+    ]
+}
