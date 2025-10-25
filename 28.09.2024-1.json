@@ -1,0 +1,25 @@
+{
+    "name": "Robert Wright",
+    "age": 54,
+    "address": {
+        "street": "Joseph Station",
+        "city": "Veronicamouth",
+        "state": "Kentucky",
+        "zip": "21214"
+    },
+    "contact": {
+        "phone": "+1-726-476-5741",
+        "servicePhone": "800882624"
+    },
+    "birthday": "1971-04-07",
+    "ip": "152.96.91.204",
+    "foo": "bar",
+    "profile": {
+        "about": "Baby major popular military team design thing. Your writer onto student. Guy enter board usually.\nConsider western tell player memory book everything. Hear best catch. Bank so thing which successful.",
+        "bio": "Themselves box have.\nComputer pass up. Here travel number although. Girl assume week.\nUntil certain site research. Manager bill rich market now thing dark trip."
+    },
+    "currency": [
+        "IMP",
+        "Manx pound"
+    ]
+}
