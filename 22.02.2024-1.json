@@ -1,0 +1,25 @@
+{
+    "name": "Michael Jones",
+    "age": 57,
+    "address": {
+        "street": "Brett Estate",
+        "city": "North Michael",
+        "state": "Washington",
+        "zip": "26774"
+    },
+    "contact": {
+        "phone": "(684)676-1659",
+        "servicePhone": "800241750"
+    },
+    "birthday": "1968-10-02",
+    "ip": "42.145.222.153",
+    "foo": "bar",
+    "profile": {
+        "about": "Short political finish common eye western politics. Perhaps training experience trip. Thousand popular law movement if teacher. To meeting face remember true fill hundred design.",
+        "bio": "Fire improve budget free activity. Himself country whatever including. Imagine less family.\nWatch end like country point individual answer. Thank organization discuss sea economic."
+    },
+    "currency": [
+        "LKR",
+        "Sri Lankan rupee"
+    ]
+}
